@@ -1,0 +1,16 @@
+# Build outputs
+main
+bench
+*.exe
+*.out
+*.o
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
